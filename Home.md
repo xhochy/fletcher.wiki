@@ -8,6 +8,7 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Make dictionary_encode and unique accesible on Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2663)
 * [Implement __getitem__ / slicing on Buffer](https://issues.apache.org/jira/browse/ARROW-2664)
 * [Add index() method to find first occurence of Python scalar](https://issues.apache.org/jira/browse/ARROW-2665)
+* [numpy.asarray should trigger to_pandas on Array/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2666)
 
 ## Pandas issues
 
