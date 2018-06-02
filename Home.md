@@ -1,7 +1,11 @@
 Welcome to the fletcher wiki!
 
-We mainly use this space to collect links to related projects, e.g. upstream issues that we would like to see fixed in general
+We mainly use this space to collect links to related projects, e.g. upstream issues that we would like to see fixed in general.
 
-## Pandas Issues
+## Apache Arrow issues
 
-https://github.com/pandas-dev/pandas/issues/21296
+* [Add to_pandas to ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2662)
+
+## Pandas issues
+
+* [Series[EA].astype always casts intermediate to NumPy array](https://github.com/pandas-dev/pandas/issues/21296)
