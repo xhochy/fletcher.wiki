@@ -9,6 +9,8 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Implement __getitem__ / slicing on Buffer](https://issues.apache.org/jira/browse/ARROW-2664)
 * [Add index() method to find first occurence of Python scalar](https://issues.apache.org/jira/browse/ARROW-2665)
 * [numpy.asarray should trigger to_pandas on Array/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2666)
+* [[C++] Implement take kernel functions](https://issues.apache.org/jira/browse/ARROW-772)
+* [Add pandas-like take method to Array/Column/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2667)
 
 ## Pandas issues
 
