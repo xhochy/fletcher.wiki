@@ -7,6 +7,7 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Add to_pandas to ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2662)
 * [Make dictionary_encode and unique accesible on Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2663)
 * [Implement __getitem__ / slicing on Buffer](https://issues.apache.org/jira/browse/ARROW-2664)
+* [Add index() method to find first occurence of Python scalar](https://issues.apache.org/jira/browse/ARROW-2665)
 
 ## Pandas issues
 
