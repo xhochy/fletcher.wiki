@@ -16,3 +16,4 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 ## Pandas issues
 
 * [Series[EA].astype always casts intermediate to NumPy array](https://github.com/pandas-dev/pandas/issues/21296)
+* [Direct delegation of Series methods to ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21305)
