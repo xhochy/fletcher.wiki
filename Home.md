@@ -13,6 +13,7 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Add pandas-like take method to Array/Column/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2667)
 * [Add nicer __repr__ for Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-889)
 * [Variable step size slicing for arrays](https://issues.apache.org/jira/browse/ARROW-2714)
+* [pa.array from np.datetime[D] and type=pa.date64 produces invalid results](https://issues.apache.org/jira/browse/ARROW-2741)
 
 ## Pandas issues
 
