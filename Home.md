@@ -20,3 +20,4 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Series[EA].astype always casts intermediate to NumPy array](https://github.com/pandas-dev/pandas/issues/21296)
 * [Direct delegation of Series methods to ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21305)
 * [pd.concat of Series with int64 column and Serias with int64-ExtensionArray yields int64](https://github.com/pandas-dev/pandas/issues/21792)
+* [Accept constant memoryviews in HashTable.lookup](https://github.com/pandas-dev/pandas/pull/21688)
