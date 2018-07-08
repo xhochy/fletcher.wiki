@@ -4,8 +4,8 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 
 ## Apache Arrow issues
 
-* 🔜[Add to_pandas to ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2662)
-* 🔜[Make dictionary_encode and unique accesible on Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2663)
+* ~[Add to_pandas to ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2662)~ `0.10.0`
+* ~[Make dictionary_encode and unique accesible on Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2663)~ `0.10.0`
 * ~[Implement __getitem__ / slicing on Buffer](https://issues.apache.org/jira/browse/ARROW-2664)~ `0.10.0`
 * [Add index() method to find first occurence of Python scalar](https://issues.apache.org/jira/browse/ARROW-2665)
 * [numpy.asarray should trigger to_pandas on Array/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2666)
@@ -21,4 +21,4 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Series[EA].astype always casts intermediate to NumPy array](https://github.com/pandas-dev/pandas/issues/21296)
 * [Direct delegation of Series methods to ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21305)
 * [pd.concat of Series with int64 column and Serias with int64-ExtensionArray yields int64](https://github.com/pandas-dev/pandas/issues/21792)
-* [Accept constant memoryviews in HashTable.lookup](https://github.com/pandas-dev/pandas/pull/21688)
+* ~[Accept constant memoryviews in HashTable.lookup](https://github.com/pandas-dev/pandas/pull/21688)~ `0.24.0`
