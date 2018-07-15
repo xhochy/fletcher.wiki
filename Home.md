@@ -15,6 +15,7 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [Variable step size slicing for arrays](https://issues.apache.org/jira/browse/ARROW-2714)
 * ~[pa.array from np.datetime[D] and type=pa.date64 produces invalid results](https://issues.apache.org/jira/browse/ARROW-2741)~ `0.10.0`
 * [Inconsistent handling of np.nan](https://issues.apache.org/jira/browse/ARROW-2806)
+* [Casting float NaN to int should raise an error on safe cast](https://issues.apache.org/jira/browse/ARROW-2854)
 
 ## Pandas issues
 
