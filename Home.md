@@ -11,10 +11,10 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * [numpy.asarray should trigger to_pandas on Array/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2666)
 * [[C++] Implement take kernel functions](https://issues.apache.org/jira/browse/ARROW-772)
 * [Add pandas-like take method to Array/Column/ChunkedArray](https://issues.apache.org/jira/browse/ARROW-2667)
-* [Add nicer __repr__ for Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-889)
+* ~[Add nicer __repr__ for Column / ChunkedArray](https://issues.apache.org/jira/browse/ARROW-889)~ `0.10.0`
 * [Variable step size slicing for arrays](https://issues.apache.org/jira/browse/ARROW-2714)
 * ~[pa.array from np.datetime[D] and type=pa.date64 produces invalid results](https://issues.apache.org/jira/browse/ARROW-2741)~ `0.10.0`
-* [Inconsistent handling of np.nan](https://issues.apache.org/jira/browse/ARROW-2806)
+* ~[Inconsistent handling of np.nan](https://issues.apache.org/jira/browse/ARROW-2806)~ `0.10.0`
 * [Casting float NaN to int should raise an error on safe cast](https://issues.apache.org/jira/browse/ARROW-2854)
 
 ## Pandas issues
