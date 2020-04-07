@@ -20,11 +20,11 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 
 ## Pandas issues
 
-* [Series[EA].astype always casts intermediate to NumPy array](https://github.com/pandas-dev/pandas/issues/21296)
+* ~[Series[EA].astype always casts intermediate to NumPy array](https://github.com/pandas-dev/pandas/issues/21296) `0.24.0`
 * [Direct delegation of Series methods to ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21305)
 * [pd.concat of Series with int64 column and Serias with int64-ExtensionArray yields int64](https://github.com/pandas-dev/pandas/issues/21792)
 * ~[Accept constant memoryviews in HashTable.lookup](https://github.com/pandas-dev/pandas/pull/21688)~ `0.24.0`
-* [_reduce needs to be defined on non-NumPy ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21920) / [add reduce op (and groupby reduce) support to EA](https://github.com/pandas-dev/pandas/issues/21789)
-* [BUG: pandas.core.ops.dispatch_to_extension_op fails with UnboundLocalError](https://github.com/pandas-dev/pandas/issues/22414)
+* ~[_reduce needs to be defined on non-NumPy ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21920) / [add reduce op (and groupby reduce) support to EA](https://github.com/pandas-dev/pandas/issues/21789)
+* [BUG: pandas.core.ops.dispatch_to_extension_op fails with UnboundLocalError](https://github.com/pandas-dev/pandas/issues/22414)~ `0.24.0`
 * [BUG: ExtensionArray formatting of datetime-like forces nanosecond precision](https://github.com/pandas-dev/pandas/issues/33319)
 * [BUG: concat_{categorical, compat} leads to erroneous result on non-ns datetime-EA](https://github.com/pandas-dev/pandas/issues/33331)
