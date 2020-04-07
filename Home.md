@@ -16,6 +16,7 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * ~[pa.array from np.datetime[D] and type=pa.date64 produces invalid results](https://issues.apache.org/jira/browse/ARROW-2741)~ `0.10.0`
 * ~[Inconsistent handling of np.nan](https://issues.apache.org/jira/browse/ARROW-2806)~ `0.10.0`
 * [Casting float NaN to int should raise an error on safe cast](https://issues.apache.org/jira/browse/ARROW-2854)
+* [[Python] Implement to_numpy on ChunkedArray](https://issues.apache.org/jira/browse/ARROW-8350)
 
 ## Pandas issues
 
@@ -25,3 +26,5 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * ~[Accept constant memoryviews in HashTable.lookup](https://github.com/pandas-dev/pandas/pull/21688)~ `0.24.0`
 * [_reduce needs to be defined on non-NumPy ExtensionArrays](https://github.com/pandas-dev/pandas/issues/21920) / [add reduce op (and groupby reduce) support to EA](https://github.com/pandas-dev/pandas/issues/21789)
 * [BUG: pandas.core.ops.dispatch_to_extension_op fails with UnboundLocalError](https://github.com/pandas-dev/pandas/issues/22414)
+* [BUG: ExtensionArray formatting of datetime-like forces nanosecond precision](https://github.com/pandas-dev/pandas/issues/33319)
+* [BUG: concat_{categorical, compat} leads to erroneous result on non-ns datetime-EA](https://github.com/pandas-dev/pandas/issues/33331)
