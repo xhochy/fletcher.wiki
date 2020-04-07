@@ -16,7 +16,6 @@ We mainly use this space to collect links to related projects, e.g. upstream iss
 * ~[pa.array from np.datetime[D] and type=pa.date64 produces invalid results](https://issues.apache.org/jira/browse/ARROW-2741)~ `0.10.0`
 * ~[Inconsistent handling of np.nan](https://issues.apache.org/jira/browse/ARROW-2806)~ `0.10.0`
 * ~[Casting float NaN to int should raise an error on safe cast](https://issues.apache.org/jira/browse/ARROW-2854)~ `0.11.0`
-* [[Python] Implement to_numpy on ChunkedArray](https://issues.apache.org/jira/browse/ARROW-8350)
 
 ## Pandas issues
 
